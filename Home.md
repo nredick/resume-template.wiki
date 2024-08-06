@@ -59,6 +59,3 @@ In the preamble of the `tex` document (before \begin{document}), add:
 > Note that the description is optional and can be removed.
 
 
-## Troubleshooting
-
-![alt text](./assets/image.png)
