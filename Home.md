@@ -1,6 +1,4 @@
-# Template Documentation
-
-## Repository set up
+# Repository set up
 
 1. use template
 2. default branch = main
@@ -8,7 +6,7 @@
 
 > Note that all commands options inside `[]` are _optional_ and the brackets and their contents can be removed
 
-## Setting default values
+# Setting default values
 
 Existing defaults:
 
@@ -21,7 +19,7 @@ In the preamble of the `tex` document (before \begin{document}), add:
 \renewcommand{<command name>}{<desired value>}
 ```
 
-## Location formatting options
+# Location formatting options
 
 1. Location on its own line, between name and links (`\resumeheadercontent` options)
 
@@ -30,7 +28,7 @@ In the preamble of the `tex` document (before \begin{document}), add:
 
 2. In-line location definition, alongside the profile links: `\inlinelocation{location}[\faIcon{map-marker-alt}]`
 
-## Education section options
+# Education section options
 
 1. Single-line educational details
 
@@ -57,5 +55,3 @@ In the preamble of the `tex` document (before \begin{document}), add:
 3. Without GPA: replace `schoolwithgpa` with `schoolwithoutgpa` and delete the brackets and value for GPA
 
 > Note that the description is optional and can be removed.
-
-
