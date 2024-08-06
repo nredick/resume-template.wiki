@@ -61,4 +61,4 @@ In the preamble of the `tex` document (before \begin{document}), add:
 
 ## Troubleshooting
 
-<!-- ![alt text](./assets/image.png) -->
+![alt text](./assets/image.png)
