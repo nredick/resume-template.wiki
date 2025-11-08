@@ -1,0 +1,1 @@
+To turn off publishing via GitHub Actions, simply delete or comment out the workflow file at `.github/workflows/build.yml` in your repository.

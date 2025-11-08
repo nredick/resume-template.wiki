@@ -55,3 +55,96 @@ This page collects complete, ready-to-paste sections.
     \end{resumeitemize}
 }
 ```
+
+### Awards
+
+```latex
+\section{Awards}
+\award[
+    layout=2,
+    title=Best Paper Award,
+    organization=Conference on X,
+    date=2023,
+    amount=\$500
+]{
+    Short description (optional).
+}
+```
+
+### Skills (lists)
+
+```latex
+\section{Skills (by line)}
+\skills[
+    name={Some Skills},
+]{
+    Juggling, Baking, Origami, Whittling, Gardening
+}
+```
+
+### Skills (bars)
+
+```latex
+\section{Skills (with bars)}
+\skillbar[width=5, percent=80, textcolor=white, height=0.6, rounding=7pt, layout=3]{Yodelling}
+\skillbar[width=5, percent=60, textcolor=white, height=0.6, rounding=6pt, layout=3]{Juggling}
+```
+
+### Certifications
+
+```latex
+\section{Certifications}
+\cert[
+    layout=2,
+    title={Knitting Instructor},
+    organization={Knitting University},
+    date=Aug 2025,
+    expiration=Aug 2027,
+]{
+}
+```
+
+### Teaching
+
+```latex
+\section{Teaching}
+\teaching[
+    layout=3,
+    course={ENG 100: Spelling},
+    institution={Example College},
+    location={Test Town, EX},
+    date=\daterange{2025/04/01}{2025/06/06},
+]{
+    \begin{resumeitemize}
+        \item Designed course materials and assessments
+    \end{resumeitemize}
+}
+```
+
+### Field work
+
+```latex
+\section{Field Work}
+\field[
+    layout=3,
+    activity=Lamp Post Inspection,
+    who={City of Chicago},
+    location={Chicago, IL},
+    date=Sept 2025,
+    length={3 days},
+]{
+    \begin{resumeitemize}
+        \item Conducted visual inspections and recorded data
+    \end{resumeitemize}
+}
+```
+
+### Publications / Bibliography (papers vs talks)
+
+```latex
+% Print talks only (assuming talk entries are type=misc or keyword=talk)
+\printbibliography[heading=subbibliography,title={Talks},type=misc]
+
+% Print papers (everything not marked as talk)
+\printbibliography[heading=subbibliography,title={Papers},nottype=misc]
+```
