@@ -1,8 +1,8 @@
-# Teaching (`\teaching`)
+## `\teaching`
 
 Teaching entries are like experience entries but for courses taught.
 
-## Keys
+### Keys
 - `layout` — 1, 2, or 3
 - `course` — course title
 - `institution` — institution name
@@ -10,7 +10,7 @@ Teaching entries are like experience entries but for courses taught.
 - `date` — date or `\daterange{start}{end}`
 - `link` — optional URL
 
-## Example
+### Example
 
 ```latex
 \teaching[

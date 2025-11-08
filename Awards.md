@@ -1,15 +1,15 @@
-# Awards (`\award`)
+## `\award`
 
 Use `\award` to add honors, grants, or awards, etc.
 
-## Keys
+### Keys
 - `layout` — 1 or 2 (default 2)
 - `title` — award title
 - `organization` — awarding body
 - `date` — year or full date
 - `amount` — optional amount or note
 
-## Examples
+### Examples
 
 ```latex
 \award[

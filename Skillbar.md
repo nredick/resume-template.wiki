@@ -1,8 +1,8 @@
-# Skill bar (`\skillbar`)
+## `\skillbar`
 
 Visual skill bars powered by TikZ.
 
-## Keys
+### Keys
 - `width` — numeric width (default 5)
 - `height` — bar height (default 0.45)
 - `rounding` — corner rounding (default 6.5pt)
@@ -14,7 +14,7 @@ Visual skill bars powered by TikZ.
 - `textcolor` — color of label text, default black
   - recommended to use white when layout=3 for best readability
 
-## Example
+### Example
 
 ```latex
 \skillbar[width=5, percent=80, textcolor=white, height=0.6, rounding=7pt, layout=3]{Yodelling}

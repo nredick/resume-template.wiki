@@ -1,4 +1,4 @@
-# Global settings and customization
+<!-- # Global settings and customization -->
 
 ## Setting default values
 

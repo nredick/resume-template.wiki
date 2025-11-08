@@ -1,8 +1,8 @@
-# Certifications (`\cert`)
+## `\cert`
 
 Create a certification entry with optional expiration and link.
 
-## Keys
+### Keys
 - `layout` — 1, 2, or 3 (default 1)
 - `title` — certification name
 - `organization` — issuing body
@@ -10,7 +10,7 @@ Create a certification entry with optional expiration and link.
 - `expiration` — optional expiration
 - `link` — optional URL
 
-## Example
+### Example
 
 ```latex
 \cert[

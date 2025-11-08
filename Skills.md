@@ -1,12 +1,12 @@
-# Skills (`\skills`)
+## `\skills`
 
 Document lists of skills. `\skills` creates a left label and a content area.
 
-## Keys
+### Keys
 - `name` — left column title
 - `layout` — layout style (1 or 2, defaults to 2)
 
-## Example
+### Example
 
 ```latex
 \skills[

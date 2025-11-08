@@ -1,8 +1,8 @@
-# Experience (`\experience`)
+## `\experience`
 
 Creates an experience, job, or project entry. Similar API to `\edu`.
 
-## Keys
+### Keys
 - `layout` — 1, 2, or 3 (default 2)
 - `title` — the role or title
 - `company` — organization name
@@ -10,7 +10,7 @@ Creates an experience, job, or project entry. Similar API to `\edu`.
 - `date` — date or `\daterange{start}{end}`
 - `link` — optional URL to the company or project
 
-## Examples
+### Examples
 
 Two-line default:
 

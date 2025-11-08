@@ -1,8 +1,8 @@
-# Examples and copy-paste snippets
+## Examples and copy-paste snippets
 
 This page collects complete, ready-to-paste sections.
 
-## Full header example
+### Full header example
 
 ```latex
 \resumeheader[
@@ -19,7 +19,7 @@ This page collects complete, ready-to-paste sections.
 }
 ```
 
-## Education
+### Education
 
 ```latex
 \section{Education}
@@ -37,7 +37,7 @@ This page collects complete, ready-to-paste sections.
 }
 ```
 
-## Experience
+### Experience
 
 ```latex
 

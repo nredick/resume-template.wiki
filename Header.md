@@ -1,4 +1,4 @@
-# Header / Links
+<!-- # Header / Links -->
 
 This page documents `\resumeheader`, `\resumeheaderlink`, and `\inlinelocation`.
 

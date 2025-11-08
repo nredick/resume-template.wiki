@@ -1,8 +1,8 @@
-# Education (`\edu`)
+## `\edu`
 
 The `\edu` command creates an education entry. It accepts key/value options and an optional description argument.
 
-## Keys
+### Keys
 - `layout` — 1, 2, or 3 (default 2)
 - `name` — Institution name
 - `date` — date or `\daterange{start}{end}`
@@ -10,7 +10,7 @@ The `\edu` command creates an education entry. It accepts key/value options and 
 - `gpa` — optional GPA
 - `degree` — optional degree text
 
-## Examples
+### Examples
 
 ```latex
 \edu[

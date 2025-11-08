@@ -1,4 +1,4 @@
-# Bibliography & Publications
+<!-- # Bibliography & Publications -->
 
 This template uses `biblatex` (backend `biber`) and `resume.bib` as the default bibliography file.
 
