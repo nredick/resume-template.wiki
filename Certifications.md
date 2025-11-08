@@ -22,5 +22,3 @@ Create a certification entry with optional expiration and link.
 ]{
 }
 ```
-
-```

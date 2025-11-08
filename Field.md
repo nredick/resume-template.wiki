@@ -21,5 +21,3 @@ Desgined for fieldwork.
     \end{resumeitemize}
 }
 ```
-
-```
